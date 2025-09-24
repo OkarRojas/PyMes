@@ -18,6 +18,32 @@ export const getAllIngresos = async () => {
   return data;
 };
 
+export const getProductos = async () => {
+  const { data, error } = await supabase
+    .from('Productos')
+    .select('*');
+
+  if (error) {
+    console.error('Error al obtener los ingresos:', error);
+    throw error; // Lanzamos el error para que el componente que llama lo pueda manejar.
+  }
+
+  return data;
+};
+
+export const setMateriasPrimas = async () => {
+  const { data, error } = await supabase
+    .from('Materias_primas')
+    .select('*');
+
+  if (error) {
+    console.error('Error al obtener las materias primas:', error);
+    throw error; // Lanzamos el error para que el componente que llama lo pueda manejar.
+  }
+
+  return data;
+};
+
 export const getAllValores = async () => {
   const { data, error } = await supabase
     .from('Ingresos')
