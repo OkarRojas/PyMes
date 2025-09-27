@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { getAllIngresos, crearIngreso, getSumaTotalIngresos, getDiferenciaIngresosSaldo } from './ingresosService.js';
+import { getAllIngresos, crearIngreso, getSumaTotalIngresos, getDiferenciaIngresosSaldo } from '../Model/src/ingresosService.js';
 
 function App() {
   const [Ingresos, setIngresos] = useState([]);
